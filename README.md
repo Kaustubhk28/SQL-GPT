@@ -2,7 +2,7 @@
 
 The **IPL Data Chatbot** is an interactive web application built with **Streamlit** that allows users to query IPL (Indian Premier League) data from 2008 to 2024 using natural language. The chatbot uses **OpenAI's GPT-4** to generate SQL queries dynamically and fetches data from a **Snowflake** database.
 
-**🌐 [Try the IPL Data Chatbot Here](https://iplchatbot.streamlit.app/)**
+**This project is retired and its app is offline.** I replaced it with [Every Ball Counts](https://kaustubhk28.github.io/every-ball-counts/), which replays any IPL match and shows each team's chance of winning after every ball ([code](https://github.com/Kaustubhk28/every-ball-counts)).
 
 ---
 ## ✨ Features
